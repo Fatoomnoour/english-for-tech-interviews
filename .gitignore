@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal recordings and private notes
+*.mp3
+*.wav
+*.m4a
+*.mp4
+.private/
+
+# Local tooling
+.env
+.env.*
